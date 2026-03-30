@@ -17,7 +17,7 @@ export const products = [
   },
   {
     id: 2,
-    name: "Volcano Spicy Pizza",
+    name: "Volcano Spicy Pizza.",
     category: "Pizzas",
     price: 18.50,
     image: "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80",
